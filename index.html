@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- Meta etiqueta para asegurar que la página se vea bien en dispositivos móviles -->
+  <title>Lista de tareas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><!-- Preconexión a Google Fonts para mejorar el rendimiento -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><!-- Preconexión a Google Fonts para mejorar el rendimiento -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"><!-- Enlace a la fuente IBM Plex Sans desde Google Fonts -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1 class="titulo">Lista de tareas de IGNACIO</h1>
+
+    <form class="formulario" id="formulario"><!-- Formulario para añadir nuevas tareas -->
+      <input type="text" id="entrada" placeholder="Crear una tarea" autocomplete="off" aria-label="Nueva tarea">
+      <button type="submit" class="btn-anadir">Añadir</button>
+    </form>
+
+    <ul class="lista" id="lista"><li class="vacio">No has añadido ninguna tarea aún</li></ul>
+  </main>
+
+  <script src="script.js"></script><!-- Enlace al archivo JavaScript que contiene la lógica de la aplicación -->
+
+
+</body>
+
+</html>
